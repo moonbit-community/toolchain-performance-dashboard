@@ -1,7 +1,301 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T07:56:40.117Z",
+  "generatedAt": "2026-12-19T07:28:59.819Z",
   "runs": [
+    {
+      "schemaVersion": 1,
+      "id": "50457982076-1",
+      "startedAt": "2026-12-19T07:07:20.446Z",
+      "completedAt": "2026-12-19T07:27:59.254Z",
+      "coreSha": "8b563c62242c4355d387a5471dd5adb74ddabc2e",
+      "workflow": {
+        "repository": "moonbit-community/toolchain-performance-dashboard",
+        "runId": "50457982076",
+        "runAttempt": 1,
+        "runNumber": 132,
+        "event": "schedule",
+        "ref": "refs/heads/main",
+        "sha": "fc835bd55efb91fe74ef47df0141a5159aa85dfa",
+        "url": "https://github.com/moonbit-community/toolchain-performance-dashboard/actions/runs/50457982076/attempts/1"
+      },
+      "toolchains": [
+        {
+          "os": "ubuntu",
+          "stable": {
+            "channel": "stable",
+            "requestedVersion": "latest",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc2+ca74ebe6d (2026-12-04)",
+            "version": "v1.0.0-rc2+ca74ebe6d",
+            "commit": "ca74ebe6d",
+            "date": "2026-12-04",
+            "normalized": "v1.0.0-rc2+ca74ebe6d|ca74ebe6d|2026-12-04",
+            "errorSummary": null
+          },
+          "preRelease": {
+            "channel": "pre-release",
+            "requestedVersion": "pre-release",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc3+4f581611f (2026-12-18)",
+            "version": "v1.0.0-rc3+4f581611f",
+            "commit": "4f581611f",
+            "date": "2026-12-18",
+            "normalized": "v1.0.0-rc3+4f581611f|4f581611f|2026-12-18",
+            "errorSummary": null
+          },
+          "candidate": {
+            "channel": "pre-release",
+            "requestedVersion": "pre-release",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc3+4f581611f (2026-12-18)",
+            "version": "v1.0.0-rc3+4f581611f",
+            "commit": "4f581611f",
+            "date": "2026-12-18",
+            "normalized": "v1.0.0-rc3+4f581611f|4f581611f|2026-12-18",
+            "errorSummary": null
+          },
+          "selection": {
+            "selectedChannel": "pre-release",
+            "stableMatchesPreRelease": false,
+            "reason": "pre-release-differs"
+          }
+        },
+        {
+          "os": "windows",
+          "stable": {
+            "channel": "stable",
+            "requestedVersion": "latest",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc2+ca74ebe6d (2026-12-04)",
+            "version": "v1.0.0-rc2+ca74ebe6d",
+            "commit": "ca74ebe6d",
+            "date": "2026-12-04",
+            "normalized": "v1.0.0-rc2+ca74ebe6d|ca74ebe6d|2026-12-04",
+            "errorSummary": null
+          },
+          "preRelease": {
+            "channel": "pre-release",
+            "requestedVersion": "pre-release",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc3+4f581611f (2026-12-18)",
+            "version": "v1.0.0-rc3+4f581611f",
+            "commit": "4f581611f",
+            "date": "2026-12-18",
+            "normalized": "v1.0.0-rc3+4f581611f|4f581611f|2026-12-18",
+            "errorSummary": null
+          },
+          "candidate": {
+            "channel": "pre-release",
+            "requestedVersion": "pre-release",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc3+4f581611f (2026-12-18)",
+            "version": "v1.0.0-rc3+4f581611f",
+            "commit": "4f581611f",
+            "date": "2026-12-18",
+            "normalized": "v1.0.0-rc3+4f581611f|4f581611f|2026-12-18",
+            "errorSummary": null
+          },
+          "selection": {
+            "selectedChannel": "pre-release",
+            "stableMatchesPreRelease": false,
+            "reason": "pre-release-differs"
+          }
+        },
+        {
+          "os": "macos",
+          "stable": {
+            "channel": "stable",
+            "requestedVersion": "latest",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc2+ca74ebe6d (2026-12-04)",
+            "version": "v1.0.0-rc2+ca74ebe6d",
+            "commit": "ca74ebe6d",
+            "date": "2026-12-04",
+            "normalized": "v1.0.0-rc2+ca74ebe6d|ca74ebe6d|2026-12-04",
+            "errorSummary": null
+          },
+          "preRelease": {
+            "channel": "pre-release",
+            "requestedVersion": "pre-release",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc3+4f581611f (2026-12-18)",
+            "version": "v1.0.0-rc3+4f581611f",
+            "commit": "4f581611f",
+            "date": "2026-12-18",
+            "normalized": "v1.0.0-rc3+4f581611f|4f581611f|2026-12-18",
+            "errorSummary": null
+          },
+          "candidate": {
+            "channel": "pre-release",
+            "requestedVersion": "pre-release",
+            "installationStatus": "ok",
+            "parseStatus": "ok",
+            "rawVersion": "v1.0.0-rc3+4f581611f (2026-12-18)",
+            "version": "v1.0.0-rc3+4f581611f",
+            "commit": "4f581611f",
+            "date": "2026-12-18",
+            "normalized": "v1.0.0-rc3+4f581611f|4f581611f|2026-12-18",
+            "errorSummary": null
+          },
+          "selection": {
+            "selectedChannel": "pre-release",
+            "stableMatchesPreRelease": false,
+            "reason": "pre-release-differs"
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "ubuntu/wasm",
+          "os": "ubuntu",
+          "backend": "wasm",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 3027.402655500002,
+          "candidateMedianMs": 2907.1383929999956,
+          "deltaPercent": -3.9725228582170065,
+          "errorSummary": null
+        },
+        {
+          "id": "ubuntu/wasm-gc",
+          "os": "ubuntu",
+          "backend": "wasm-gc",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 2716.2604880000144,
+          "candidateMedianMs": 2632.6948074999964,
+          "deltaPercent": -3.0764972972657554,
+          "errorSummary": null
+        },
+        {
+          "id": "ubuntu/js",
+          "os": "ubuntu",
+          "backend": "js",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 2858.9456000000355,
+          "candidateMedianMs": 2754.990347999963,
+          "deltaPercent": -3.6361395613848413,
+          "errorSummary": null
+        },
+        {
+          "id": "ubuntu/native",
+          "os": "ubuntu",
+          "backend": "native",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 2938.501928500016,
+          "candidateMedianMs": 2819.160269999993,
+          "deltaPercent": -4.061309517701837,
+          "errorSummary": null
+        },
+        {
+          "id": "windows/wasm",
+          "os": "windows",
+          "backend": "wasm",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 4823.233249999976,
+          "candidateMedianMs": 4737.356599999992,
+          "deltaPercent": -1.7804788934888067,
+          "errorSummary": null
+        },
+        {
+          "id": "windows/wasm-gc",
+          "os": "windows",
+          "backend": "wasm-gc",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 4251.58415000001,
+          "candidateMedianMs": 4216.86235000001,
+          "deltaPercent": -0.8166791194759551,
+          "errorSummary": null
+        },
+        {
+          "id": "windows/js",
+          "os": "windows",
+          "backend": "js",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 4726.665350000025,
+          "candidateMedianMs": 4610.235149999964,
+          "deltaPercent": -2.463263027496967,
+          "errorSummary": null
+        },
+        {
+          "id": "windows/native",
+          "os": "windows",
+          "backend": "native",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 5108.481999999902,
+          "candidateMedianMs": 5022.453500000003,
+          "deltaPercent": -1.6840325560489426,
+          "errorSummary": null
+        },
+        {
+          "id": "macos/wasm",
+          "os": "macos",
+          "backend": "wasm",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 5864.5434790000145,
+          "candidateMedianMs": 5904.551791500002,
+          "deltaPercent": 0.6822067675557474,
+          "errorSummary": null
+        },
+        {
+          "id": "macos/wasm-gc",
+          "os": "macos",
+          "backend": "wasm-gc",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 5192.575438,
+          "candidateMedianMs": 5114.973979499977,
+          "deltaPercent": -1.4944695445755987,
+          "errorSummary": null
+        },
+        {
+          "id": "macos/js",
+          "os": "macos",
+          "backend": "js",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 4438.039979000052,
+          "candidateMedianMs": 4294.453249999962,
+          "deltaPercent": -3.235363576703102,
+          "errorSummary": null
+        },
+        {
+          "id": "macos/native",
+          "os": "macos",
+          "backend": "native",
+          "candidateChannel": "pre-release",
+          "status": "ok",
+          "stableMedianMs": 4797.775374999968,
+          "candidateMedianMs": 4565.124854499998,
+          "deltaPercent": -4.849133240214937,
+          "errorSummary": null
+        }
+      ],
+      "health": {
+        "status": "healthy",
+        "totalUnits": 24,
+        "okUnits": 24,
+        "failedUnits": 0,
+        "totalComparisons": 12,
+        "okComparisons": 12,
+        "parseFailures": 0
+      }
+    },
     {
       "schemaVersion": 1,
       "id": "50247999379-1",
